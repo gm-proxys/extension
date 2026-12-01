@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "GM Proxys Captcha Solver",
   "short_name": "GM Solver",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "description": "Solver de captcha e proxy GM Proxys. Entre na conta, resolva captchas e navegue pela sua proxy.",
   "incognito": "spanning",
   "icons": {
